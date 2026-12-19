@@ -1,0 +1,19 @@
+:root{--bg:#f2f5f4;--card:#fff;--ink:#17231f;--line:#dbe3df;--red:#9d2933}
+.dark{--bg:#0f1614;--card:#1a2320;--ink:#e6eeea;--line:#2f3d38}
+*{box-sizing:border-box}body{margin:0;display:flex;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans Devanagari',sans-serif}
+svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav{width:190px;min-height:100vh;background:var(--red);padding:12px;flex:none}
+nav button{display:flex;gap:10px;align-items:center;width:100%;background:none;border:0;color:#fff}nav .on{background:#fff;color:var(--red)}
+main{flex:1;min-width:0;max-width:900px;padding:20px}h1{margin:0 0 14px;font-size:1.5rem}h2{font-size:1.1rem}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.card,form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.card>b{display:block;font-size:1.3rem}.cards .card:first-child{background:var(--red);color:#fff}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+input,select,button{font:inherit;min-height:42px;padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+label input,label select{display:block;width:100%}button.main{background:var(--red);color:#fff;align-self:end;font-weight:700}
+button.ic{padding:6px 9px;margin-right:4px;vertical-align:middle}button.ic svg{display:block}
+:focus-visible{outline:3px solid #d99a2b}
+.wrap{overflow-x:auto;background:var(--card);border-radius:14px;margin-top:10px}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}
+#toast{position:fixed;bottom:16px;right:16px;z-index:3;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:10px}#toast:empty{display:none}
+@media(max-width:700px){body{display:block}nav{position:fixed;bottom:0;left:0;right:0;width:auto;min-height:0;z-index:2;display:flex;padding:4px 4px calc(4px + env(safe-area-inset-bottom))}nav button{flex:1;flex-direction:column;gap:0;padding:4px 0;font-size:.7rem}main{padding:12px 12px 90px}form{grid-template-columns:1fr}td,th{padding:6px}#toast{bottom:80px}}
+@media print{nav,button,input,select,form{display:none}body{display:block;background:#fff;color:#000}}
